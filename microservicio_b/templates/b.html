@@ -1,0 +1,15 @@
+<h1>Microservicio B - Cuenta</h1>
+
+<p>Método Pago: {{cuenta.metodo}}</p>
+<p>Próximo Pago: {{cuenta.proximo_pago}}</p>
+
+<form action="/factura" method="post">
+Monto: <input name="monto">
+<button>Agregar Factura</button>
+</form>
+
+<ul>
+{% for f in cuenta.facturas %}
+<li>${{f}}</li>
+{% endfor %}
+</ul>

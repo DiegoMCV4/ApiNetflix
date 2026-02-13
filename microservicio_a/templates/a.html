@@ -1,0 +1,13 @@
+<h1>Microservicio A - Catálogo</h1>
+<form action="/perfil" method="post">
+Nombre: <input name="nombre"><br>
+Idioma: <input name="idioma"><br>
+Calidad: <input name="calidad"><br>
+<button>Guardar</button>
+</form>
+
+<ul>
+{% for p in perfiles %}
+<li>{{p.nombre}} - {{p.idioma}} - {{p.calidad}}</li>
+{% endfor %}
+</ul>
